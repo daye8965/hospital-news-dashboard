@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-01 17:35",
+  "실행시각": "2026-12-01 20:45",
   "전체기사": 31953,
   "지면": {
     "대상": 74,
@@ -15,25 +15,25 @@
   },
   "영상": {
     "대상": 503,
-    "요청": 275,
-    "영상": 182,
-    "아님": 242,
-    "판정보류": 76,
-    "오류": 3,
-    "남은대상": 79
+    "요청": 334,
+    "영상": 205,
+    "아님": 278,
+    "판정보류": 16,
+    "오류": 4,
+    "남은대상": 20
   },
   "기자명": {
     "대상": 854,
-    "요청": 253,
+    "요청": 248,
     "채움": 2,
     "이름없음": 0,
-    "오류": 78,
+    "오류": 71,
     "차단호스트": 6,
-    "네이버바이라인없음": 167,
+    "네이버바이라인없음": 169,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/421/0009317138",
-      "길이": 255582,
-      "title": "루카스바이오, 출혈 방광염 치료제 희귀의약품 지정",
+      "url": "https://n.news.naver.com/mnews/article/421/0009314240",
+      "길이": 265476,
+      "title": "목포서 심정지 영아…병원 16곳 문의 끝 서울 이송(종합)",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",

@@ -1,11 +1,11 @@
 {
-  "실행시각": "2026-12-01 20:45",
-  "전체기사": 31953,
+  "실행시각": "2026-12-02 07:07",
+  "전체기사": 32154,
   "지면": {
-    "대상": 74,
-    "요청": 125,
-    "게재확인": 0,
-    "미게재": 74,
+    "대상": 80,
+    "요청": 126,
+    "게재확인": 13,
+    "미게재": 67,
     "오류": 0
   },
   "직접지정지면": {
@@ -14,38 +14,38 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 503,
-    "요청": 334,
-    "영상": 205,
-    "아님": 278,
-    "판정보류": 16,
-    "오류": 4,
-    "남은대상": 20
+    "대상": 505,
+    "요청": 264,
+    "영상": 176,
+    "아님": 238,
+    "판정보류": 88,
+    "오류": 3,
+    "남은대상": 91
   },
   "기자명": {
-    "대상": 854,
-    "요청": 248,
-    "채움": 2,
-    "이름없음": 0,
-    "오류": 71,
-    "차단호스트": 6,
-    "네이버바이라인없음": 169,
+    "대상": 1055,
+    "요청": 369,
+    "채움": 174,
+    "이름없음": 13,
+    "오류": 58,
+    "차단호스트": 5,
+    "네이버바이라인없음": 115,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/421/0009314240",
-      "길이": 265476,
-      "title": "목포서 심정지 영아…병원 16곳 문의 끝 서울 이송(종합)",
+      "url": "https://n.news.naver.com/mnews/article/421/0009320349",
+      "길이": 256974,
+      "title": "\"12시간 금식?\"…대부분 혈액검사, 금식 영향 크지 않았다",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
     "시간초과": true,
-    "남은대상": 852
+    "남은대상": 868
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 540,
-    "표시기사": 6737
+    "표시기사": 6793
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

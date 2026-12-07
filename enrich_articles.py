@@ -84,10 +84,10 @@ class Blocked(Exception):
     """접근 차단(403/429) — 이번 실행에서 해당 호스트 요청을 멈춘다"""
 
 
-def fetch(url):
+def fetch(url, timeout=15):
     """200이면 본문, 그 밖의 응답이면 None. 차단 응답은 Blocked"""
     time.sleep(REQUEST_DELAY)
-    resp = SESSION.get(url, timeout=15)
+    resp = SESSION.get(url, timeout=timeout)
     if resp.status_code in (403, 429):
         raise Blocked(f"{resp.status_code} {url}")
     if resp.status_code != 200:
@@ -704,7 +704,7 @@ def is_beat_reporter(row, roster):
 # **본문 영역으로 좁히는 게 핵심이다.** 페이지 전체를 정규식으로 보면 관련기사 목록과
 # <script> 안 JSON에 섞인 '[앵커]'까지 걸린다 — KBS 표본 14건이 전부 '영상'으로 나왔고,
 # 본문으로 좁히니 9건만 걸렸다(2026-10-29 확인).
-BROADCAST_NAMES = {"KBS", "SBS", "MBC", "YTN", "연합뉴스TV", "MBN", "JTBC"}
+BROADCAST_NAMES = {"KBS", "SBS", "MBC", "YTN", "연합뉴스TV", "MBN", "JTBC", "채널A", "TV조선"}
 VIDEO_BUDGET = int(os.environ.get("VIDEO_BUDGET", "400"))
 VIDEO_BODY_LEN = 8000
 
@@ -727,6 +727,18 @@ VIDEO_BODY_START = {
     "YTN": re.compile(r"""id=['"]CmAdContent['"][^>]*>"""),
     "MBN": re.compile(r"""id=['"]newsViewArea['"][^>]*>"""),
     "JTBC": None,
+    # TV조선도 전체를 본다 — 수집된 107건을 모두 받아 재 보니 21건만 표지가 걸렸고
+    # (온열질환·폭염·로봇수술 리포트, `[100세 처방전]`, `[포커스]`, 흉기 난동 등)
+    # 안 걸린 86건은 보도자료·웹 기사였다. 관련기사 목록으로 새지 않는다.
+    "TV조선": None,
+}
+# 매체에 따라서는 본문 표지 대신 **페이지가 스스로 영상이라고 밝히는 것**을 본다.
+# 채널A는 JSON-LD에 `"@type": "VideoObject"`를 넣는다 — 수집된 25건에서 본문 표지와
+# 23건이 같았고, 갈린 2건(`[현장영상]`·`[김종석의 리포트]`)은 앵커 멘트가 없을 뿐
+# **실제 방송 꼭지**였다. 그래서 채널A는 표지가 아니라 이쪽을 믿는다.
+# 본문도 `<html><head></head><body>` 조각으로 끼워 넣는 별난 모양이라 잡기 나쁘다.
+VIDEO_PAGE_MARK = {
+    "채널A": re.compile(r'"@type"\s*:\s*"VideoObject"'),
 }
 # 표지는 매체마다 모양이 다르다 — SBS는 본문에 `&lt;앵커&gt;`로 escape돼 있고,
 # MBN은 대괄호가 아니라 `【 앵커멘트 】`·`【 기자 】`를 쓴다. 둘을 빠뜨려
@@ -755,33 +767,49 @@ def enrich_video(rows, status, deadline):
 
         media = media_label(row)
         host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-        if media not in VIDEO_BODY_START or not url.startswith("http") or host in blocked_hosts:
+        page_mark = VIDEO_PAGE_MARK.get(media)
+        if (media not in VIDEO_BODY_START and page_mark is None) \
+                or not url.startswith("http") or host in blocked_hosts:
             stats["판정보류"] += 1
             continue
-        start = VIDEO_BODY_START[media]
+        start = VIDEO_BODY_START.get(media)
         if stats["요청"] >= VIDEO_BUDGET:
             stats["예산소진"] = True
             break
 
         stats["요청"] += 1
-        try:
-            page = fetch(url)
-        except Blocked:
-            blocked_hosts.add(host)
-            stats["판정보류"] += 1       # 비워 두고 다음 실행에서 다시 본다
+        # 느린 곳이 있어 한 번 더 시도한다 — 채널A가 15초 안에 못 끝나 21건이 통째로
+        # '오류'로 떨어졌다(2026-12-07). 차단(403/429)은 다시 시도해도 같으므로 바로 접는다
+        page = None
+        for attempt in range(2):
+            try:
+                page = fetch(url, timeout=15 if attempt == 0 else 40)
+                break
+            except Blocked:
+                blocked_hosts.add(host)
+                stats["판정보류"] += 1    # 비워 두고 다음 실행에서 다시 본다
+                page = ...               # 바깥에서 '건너뜀'을 가리는 표시
+                break
+            except requests.RequestException:
+                if attempt:
+                    stats["오류"] += 1
+                    page = ...
+                else:
+                    time.sleep(2)
+        if page is ...:
             continue
-        except requests.RequestException:
-            stats["오류"] += 1
-            continue
-        if start is None:
-            body = page or ""
+        if page_mark is not None:
+            is_video = bool(page_mark.search(page or ""))
         else:
-            match = start.search(page or "")
-            if not match:
-                stats["판정보류"] += 1   # 페이지 모양이 바뀌었다 — 함부로 '아님'으로 적지 않는다
-                continue
-            body = page[match.end(): match.end() + VIDEO_BODY_LEN]
-        is_video = bool(SCRIPT_MARK.search(html.unescape(body)))
+            if start is None:
+                body = page or ""
+            else:
+                match = start.search(page or "")
+                if not match:
+                    stats["판정보류"] += 1   # 페이지 모양이 바뀌었다 — 함부로 '아님'으로 적지 않는다
+                    continue
+                body = page[match.end(): match.end() + VIDEO_BODY_LEN]
+            is_video = bool(SCRIPT_MARK.search(html.unescape(body)))
         row["영상"] = "Y" if is_video else CHECKED_NONE
         stats["영상" if is_video else "아님"] += 1
 

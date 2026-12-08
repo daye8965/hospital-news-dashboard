@@ -1,11 +1,11 @@
 {
-  "실행시각": "2026-12-08 17:10",
-  "전체기사": 33019,
+  "실행시각": "2026-12-09 05:57",
+  "전체기사": 33197,
   "지면": {
-    "대상": 74,
-    "요청": 131,
-    "게재확인": 0,
-    "미게재": 74,
+    "대상": 64,
+    "요청": 117,
+    "게재확인": 4,
+    "미게재": 60,
     "오류": 0
   },
   "직접지정지면": {
@@ -14,39 +14,38 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 651,
-    "요청": 400,
-    "영상": 211,
-    "아님": 342,
-    "판정보류": 93,
+    "대상": 653,
+    "요청": 376,
+    "영상": 203,
+    "아님": 328,
+    "판정보류": 122,
     "오류": 0,
-    "예산소진": true,
-    "남은대상": 98
+    "남은대상": 122
   },
   "기자명": {
-    "대상": 890,
-    "요청": 207,
-    "채움": 5,
-    "이름없음": 0,
-    "오류": 70,
+    "대상": 1068,
+    "요청": 491,
+    "채움": 162,
+    "이름없음": 18,
+    "오류": 57,
     "차단호스트": 7,
-    "네이버바이라인없음": 125,
+    "네이버바이라인없음": 247,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/215/0001275318",
-      "길이": 279673,
-      "title": "동아ST, 의료 IT기업 도우와 맞손…의료기관 대상 AI 설루션 보급",
+      "url": "https://n.news.naver.com/mnews/article/003/0014371185",
+      "길이": 251147,
+      "title": "발언하는 현수엽 차관",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
     "시간초과": true,
-    "남은대상": 885
+    "남은대상": 888
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 542,
-    "표시기사": 7050
+    "표시기사": 7094
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

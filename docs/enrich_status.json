@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-10 16:41",
+  "실행시각": "2026-12-10 20:15",
   "전체기사": 33392,
   "지면": {
     "대상": 73,
@@ -15,29 +15,38 @@
   },
   "영상": {
     "대상": 654,
-    "요청": 249,
-    "영상": 130,
-    "아님": 193,
-    "판정보류": 54,
-    "오류": 21,
-    "시간초과": true,
-    "남은대상": 331
+    "요청": 400,
+    "영상": 205,
+    "아님": 340,
+    "판정보류": 89,
+    "오류": 1,
+    "예산소진": true,
+    "남은대상": 109
   },
   "기자명": {
     "대상": 899,
-    "요청": 0,
-    "채움": 0,
-    "이름없음": 0,
-    "오류": 0,
-    "차단호스트": 0,
-    "네이버바이라인없음": 0,
+    "요청": 168,
+    "채움": 4,
+    "이름없음": 1,
+    "오류": 68,
+    "차단호스트": 6,
+    "네이버바이라인없음": 89,
+    "네이버진단": {
+      "url": "https://n.news.naver.com/mnews/article/421/0009336006",
+      "길이": 256800,
+      "title": "김동준·한지상·강균성 뭉친 '더미션: K', 재공연 1달 전 예매율 60%",
+      "byline_s태그": false,
+      "journalist태그": true,
+      "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
+      "jsonld_author": false
+    },
     "시간초과": true,
-    "남은대상": 899
+    "남은대상": 894
   },
   "출입기자": {
     "결과": "대조 완료",
-    "명단인원": 542,
-    "표시기사": 7137
+    "명단인원": 543,
+    "표시기사": 7139
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

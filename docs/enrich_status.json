@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-11 16:41",
+  "실행시각": "2026-12-11 18:17",
   "전체기사": 33569,
   "지면": {
     "대상": 87,
@@ -15,29 +15,37 @@
   },
   "영상": {
     "대상": 657,
-    "요청": 241,
-    "영상": 127,
-    "아님": 189,
-    "판정보류": 64,
-    "오류": 21,
-    "시간초과": true,
-    "남은대상": 341
+    "요청": 392,
+    "영상": 210,
+    "아님": 337,
+    "판정보류": 110,
+    "오류": 0,
+    "남은대상": 110
   },
   "기자명": {
     "대상": 1073,
-    "요청": 0,
-    "채움": 0,
-    "이름없음": 0,
-    "오류": 0,
-    "차단호스트": 0,
-    "네이버바이라인없음": 0,
+    "요청": 394,
+    "채움": 161,
+    "이름없음": 12,
+    "오류": 54,
+    "차단호스트": 7,
+    "네이버바이라인없음": 160,
+    "네이버진단": {
+      "url": "https://n.news.naver.com/mnews/article/421/0009338077",
+      "길이": 256495,
+      "title": "한지원 서울성모 교수 '차세대 리더연구자'…암 치료 지표 개발",
+      "byline_s태그": false,
+      "journalist태그": true,
+      "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
+      "jsonld_author": false
+    },
     "시간초과": true,
-    "남은대상": 1073
+    "남은대상": 900
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 543,
-    "표시기사": 7139
+    "표시기사": 7182
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

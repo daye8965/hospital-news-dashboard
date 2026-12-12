@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-12 18:43",
+  "실행시각": "2026-12-12 21:18",
   "전체기사": 33740,
   "지면": {
     "대상": 71,
@@ -15,29 +15,37 @@
   },
   "영상": {
     "대상": 662,
-    "요청": 301,
-    "영상": 153,
-    "아님": 227,
-    "판정보류": 1,
-    "오류": 20,
-    "시간초과": true,
-    "남은대상": 282
+    "요청": 378,
+    "영상": 205,
+    "아님": 331,
+    "판정보류": 126,
+    "오류": 0,
+    "남은대상": 126
   },
   "기자명": {
     "대상": 912,
-    "요청": 0,
-    "채움": 0,
+    "요청": 361,
+    "채움": 9,
     "이름없음": 0,
-    "오류": 0,
-    "차단호스트": 0,
-    "네이버바이라인없음": 0,
+    "오류": 70,
+    "차단호스트": 7,
+    "네이버바이라인없음": 275,
+    "네이버진단": {
+      "url": "https://n.news.naver.com/mnews/article/421/0009340357",
+      "길이": 256032,
+      "title": "페니트리움바이오, 항암제 특허 전용실시권 확보…신약 개발 집중",
+      "byline_s태그": false,
+      "journalist태그": true,
+      "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
+      "jsonld_author": false
+    },
     "시간초과": true,
-    "남은대상": 912
+    "남은대상": 903
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 543,
-    "표시기사": 7219
+    "표시기사": 7221
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

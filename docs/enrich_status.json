@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-20 06:27",
+  "실행시각": "2026-12-20 10:53",
   "전체기사": 35270,
   "지면": {
     "대상": 50,
@@ -15,31 +15,22 @@
   },
   "영상": {
     "대상": 682,
-    "요청": 400,
-    "영상": 208,
-    "아님": 344,
-    "판정보류": 112,
-    "오류": 0,
-    "예산소진": true,
-    "남은대상": 130
+    "요청": 248,
+    "영상": 132,
+    "아님": 197,
+    "판정보류": 76,
+    "오류": 21,
+    "시간초과": true,
+    "남은대상": 353
   },
   "기자명": {
-    "대상": 941,
-    "요청": 379,
+    "대상": 940,
+    "요청": 0,
     "채움": 0,
-    "이름없음": 1,
-    "오류": 73,
-    "차단호스트": 7,
-    "네이버바이라인없음": 298,
-    "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/353/0000057646",
-      "길이": 236302,
-      "title": "인공관절 수술? 병원가기 전 ‘질문들’도 꼭 챙기세요",
-      "byline_s태그": false,
-      "journalist태그": true,
-      "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
-      "jsonld_author": false
-    },
+    "이름없음": 0,
+    "오류": 0,
+    "차단호스트": 0,
+    "네이버바이라인없음": 0,
     "시간초과": true,
     "남은대상": 940
   },

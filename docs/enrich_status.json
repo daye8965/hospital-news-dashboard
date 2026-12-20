@@ -1,11 +1,11 @@
 {
-  "실행시각": "2026-12-21 04:24",
+  "실행시각": "2026-12-21 06:43",
   "전체기사": 35314,
   "지면": {
-    "대상": 41,
-    "요청": 96,
-    "게재확인": 2,
-    "미게재": 39,
+    "대상": 39,
+    "요청": 93,
+    "게재확인": 1,
+    "미게재": 38,
     "오류": 0
   },
   "직접지정지면": {
@@ -23,24 +23,24 @@
     "남은대상": 126
   },
   "기자명": {
-    "대상": 984,
-    "요청": 379,
-    "채움": 37,
-    "이름없음": 3,
-    "오류": 68,
+    "대상": 944,
+    "요청": 367,
+    "채움": 0,
+    "이름없음": 2,
+    "오류": 75,
     "차단호스트": 7,
-    "네이버바이라인없음": 262,
+    "네이버바이라인없음": 283,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/020/0003771123",
-      "길이": 281287,
-      "title": "[사설]38년 시범 사업만 하던 비대면 진료 시작… ‘흑역사’ 끝내야",
+      "url": "https://n.news.naver.com/mnews/article/437/0000526484",
+      "길이": 300167,
+      "title": "[현장 줌인] '365일 24시간' 출동 대기…중환자 살리는 도로 위 히어로",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
     "시간초과": true,
-    "남은대상": 944
+    "남은대상": 942
   },
   "출입기자": {
     "결과": "대조 완료",

@@ -1,10 +1,10 @@
 {
-  "실행시각": "2026-12-21 06:43",
+  "실행시각": "2026-12-21 11:00",
   "전체기사": 35314,
   "지면": {
-    "대상": 39,
-    "요청": 93,
-    "게재확인": 1,
+    "대상": 38,
+    "요청": 91,
+    "게재확인": 0,
     "미게재": 38,
     "오류": 0
   },
@@ -15,25 +15,26 @@
   },
   "영상": {
     "대상": 683,
-    "요청": 395,
-    "영상": 214,
-    "아님": 343,
-    "판정보류": 126,
+    "요청": 400,
+    "영상": 210,
+    "아님": 334,
+    "판정보류": 77,
     "오류": 0,
-    "남은대상": 126
+    "예산소진": true,
+    "남은대상": 139
   },
   "기자명": {
-    "대상": 944,
-    "요청": 367,
+    "대상": 942,
+    "요청": 361,
     "채움": 0,
-    "이름없음": 2,
-    "오류": 75,
+    "이름없음": 0,
+    "오류": 71,
     "차단호스트": 7,
     "네이버바이라인없음": 283,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/437/0000526484",
-      "길이": 300167,
-      "title": "[현장 줌인] '365일 24시간' 출동 대기…중환자 살리는 도로 위 히어로",
+      "url": "https://n.news.naver.com/mnews/article/421/0009355240",
+      "길이": 261549,
+      "title": "법륜 스님 \"명상을 불교 벗어나 일상용어로 전파해야\"…'올해의 명상인' 첫 영예",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",

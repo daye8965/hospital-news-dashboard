@@ -1,15 +1,14 @@
 {
-  "실행시각": "2026-12-22 11:32",
+  "실행시각": "2026-12-22 11:59",
   "전체기사": 35611,
   "지면": {
-    "대상": 1280,
-    "요청": 2685,
-    "게재확인": 1174,
+    "대상": 106,
+    "요청": 276,
+    "게재확인": 56,
     "미게재": 49,
     "오류": 0,
-    "시간초과": true,
-    "날짜못찾음": 57,
-    "날짜어긋남": 563
+    "날짜어긋남": 26,
+    "날짜못찾음": 1
   },
   "직접지정지면": {
     "목록": 1,
@@ -18,29 +17,37 @@
   },
   "영상": {
     "대상": 335,
-    "요청": 0,
-    "영상": 0,
-    "아님": 0,
-    "판정보류": 0,
-    "오류": 0,
-    "시간초과": true,
-    "남은대상": 335
+    "요청": 184,
+    "영상": 86,
+    "아님": 156,
+    "판정보류": 91,
+    "오류": 2,
+    "남은대상": 93
   },
   "기자명": {
     "대상": 1239,
-    "요청": 0,
-    "채움": 0,
-    "이름없음": 0,
-    "오류": 0,
-    "차단호스트": 0,
-    "네이버바이라인없음": 0,
+    "요청": 364,
+    "채움": 264,
+    "이름없음": 21,
+    "오류": 40,
+    "차단호스트": 7,
+    "네이버바이라인없음": 30,
+    "네이버진단": {
+      "url": "https://n.news.naver.com/mnews/article/003/0014395635",
+      "길이": 268425,
+      "title": "“당뇨병성 위마비 개선 확인”…치료 가능성 제시",
+      "byline_s태그": false,
+      "journalist태그": true,
+      "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
+      "jsonld_author": false
+    },
     "시간초과": true,
-    "남은대상": 1239
+    "남은대상": 954
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 541,
-    "표시기사": 7465
+    "표시기사": 7549
   },
   "보도자료": "건너뜀 (SKIP_PRESS_RELEASES)",
   "결과": "완료"

@@ -1,14 +1,12 @@
 {
-  "실행시각": "2026-12-22 11:59",
+  "실행시각": "2026-12-22 12:53",
   "전체기사": 35611,
   "지면": {
-    "대상": 106,
-    "요청": 276,
-    "게재확인": 56,
+    "대상": 49,
+    "요청": 113,
+    "게재확인": 0,
     "미게재": 49,
-    "오류": 0,
-    "날짜어긋남": 26,
-    "날짜못찾음": 1
+    "오류": 0
   },
   "직접지정지면": {
     "목록": 1,
@@ -16,33 +14,33 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 335,
-    "요청": 184,
-    "영상": 86,
-    "아님": 156,
-    "판정보류": 91,
-    "오류": 2,
-    "남은대상": 93
+    "대상": 94,
+    "요청": 26,
+    "영상": 6,
+    "아님": 12,
+    "판정보류": 76,
+    "오류": 0,
+    "남은대상": 76
   },
   "기자명": {
-    "대상": 1239,
-    "요청": 364,
-    "채움": 264,
-    "이름없음": 21,
-    "오류": 40,
-    "차단호스트": 7,
-    "네이버바이라인없음": 30,
+    "대상": 955,
+    "요청": 230,
+    "채움": 8,
+    "이름없음": 3,
+    "오류": 85,
+    "차단호스트": 6,
+    "네이버바이라인없음": 128,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/003/0014395635",
-      "길이": 268425,
-      "title": "“당뇨병성 위마비 개선 확인”…치료 가능성 제시",
+      "url": "https://n.news.naver.com/mnews/article/421/0009356284",
+      "길이": 258093,
+      "title": "미세먼지 예보했더니 응급의료 이용 2%↓…年 1000억 절감",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
     "시간초과": true,
-    "남은대상": 954
+    "남은대상": 944
   },
   "출입기자": {
     "결과": "대조 완료",

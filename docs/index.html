@@ -106,6 +106,65 @@ header{background:var(--surface);border-bottom:1px solid var(--border);padding:1
 .report-section h2:hover .caret{transform:scale(1.15)}
 
 /* 필터 바 */
+/* ── 월간 리포트 탭 ─────────────────────────────────────────────────────── */
+.mo-form{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px}
+.mo-row1{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.mo-row1 label{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.mo-row1 input[type=month]{font-family:var(--font);font-size:13px;padding:5px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text)}
+.mo-btn{font-family:var(--font);font-size:13px;padding:6px 14px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);cursor:pointer}
+.mo-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mo-btn.primary{background:#14543F;border-color:#14543F;color:#fff;font-weight:600}
+.mo-btn.primary:hover{background:#1b6b50;color:#fff}
+.mo-note{font-size:12px;color:var(--muted)}
+/* 사용설명서 토글. 그림은 docs/monthly-guide.svg 한 장이고, 새 탭에서 열어 저장·인쇄도 됩니다 */
+.mo-guide{margin-bottom:12px}
+.mo-guide-btn{font-family:var(--font);font-size:13px;font-weight:600;padding:6px 12px;
+  border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);
+  color:var(--text);cursor:pointer}
+.mo-guide-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mo-guide-open{margin-left:8px;font-size:12px;color:var(--muted);text-decoration:none}
+.mo-guide-open:hover{color:var(--accent)}
+#mo-guide-box{margin-top:10px;border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--surface);padding:10px;overflow-x:auto}
+#mo-guide-box img{display:block;width:100%;min-width:1240px}
+.mo-warn{margin-top:12px;padding:8px 12px;border:1px solid #f0d9a8;border-radius:var(--radius);
+         background:#fdf6e6;color:#6b5420;font-size:12px;line-height:1.55}
+.mo-stats{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.mo-stat{flex:1 1 130px;border:1px solid var(--border);border-radius:var(--radius);padding:8px 12px;background:var(--bg)}
+.mo-stat span{display:block;font-size:11.5px;color:var(--muted);margin-bottom:3px}
+.mo-stat input{width:100%;font-family:var(--font);font-size:19px;font-weight:700;color:#2E7D5B;border:none;background:transparent;outline:none;padding:0}
+.mo-picks{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.mo-grp{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.mo-grp h4{margin:0;padding:7px 12px;background:var(--bg);font-size:12.5px;font-weight:700;color:var(--text);border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center}
+.mo-grp h4 em{font-style:normal;font-weight:500;color:var(--muted);font-size:11.5px}
+.mo-grp h4 button{margin-left:auto;font-family:var(--font);font-size:11.5px;padding:3px 9px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--muted);cursor:pointer}
+/* 줄 위의 머릿말. 날짜·건수를 눌러 오름/내림차순으로 바꿉니다 */
+.mo-head{display:flex;gap:6px;align-items:center;padding:4px 12px;background:var(--surface);
+  border-bottom:1px solid var(--border);font-size:11px;color:var(--muted)}
+.mo-head .lbl{margin-right:2px}
+.mo-sort{font-family:var(--font);font-size:11px;padding:2px 8px;border:1px solid var(--border);
+  border-radius:20px;background:var(--surface);color:var(--muted);cursor:pointer;white-space:nowrap}
+.mo-sort:hover{border-color:var(--accent);color:var(--accent)}
+.mo-sort.on{border-color:var(--accent);background:var(--accent-bg);color:var(--accent);font-weight:600}
+.mo-head .ttl{margin-left:auto;font-size:11px;color:var(--muted)}
+.mo-item{display:flex;gap:9px;align-items:center;padding:5px 12px;border-bottom:1px solid var(--border)}
+.mo-item:last-child{border-bottom:none}
+.mo-item input[type=checkbox]{flex:0 0 auto;margin:0;cursor:pointer}
+/* 체크 범위를 날짜까지 넓힌다 — 작은 네모만 노리지 않아도 켜지도록.
+   제목 입력칸은 label 밖에 둔다. 안에 넣으면 글자를 고치려고 눌렀을 때 체크가 뒤집힌다 */
+.mo-hit{flex:0 0 auto;display:flex;gap:9px;align-items:center;cursor:pointer;
+        padding:4px 7px 4px 4px;margin:-4px 0 -4px -4px;border-radius:var(--radius)}
+.mo-hit:hover{background:var(--bg)}
+.mo-item .cnt{flex:0 0 auto;font-size:11px;color:var(--muted);min-width:42px;text-align:right}
+.mo-all{margin-left:4px;display:flex;gap:5px;align-items:center;font-size:11.5px;
+        font-weight:500;color:var(--muted);cursor:pointer;user-select:none}
+.mo-all input{margin:0;cursor:pointer}
+.mo-item input[type=text]{flex:1 1 auto;font-family:var(--font);font-size:12.5px;padding:4px 8px;border:1px solid transparent;border-radius:var(--radius);background:transparent;color:var(--text);outline:none}
+.mo-item input[type=text]:hover{border-color:var(--border)}
+.mo-item input[type=text]:focus{border-color:var(--accent);background:var(--bg)}
+.mo-item a{flex:0 0 auto;font-size:11px;color:var(--muted);text-decoration:none}
+.mo-item a:hover{color:var(--accent)}
+#mo-preview{width:100%;height:1080px;border:1px solid var(--border);border-radius:var(--radius);background:#fff}
 .filter-bar{background:var(--surface);border-bottom:1px solid var(--border);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .filter-bar input,.filter-bar select{font-family:var(--font);font-size:13px;padding:5px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);outline:none;transition:border-color .15s}
 .filter-bar input:focus,.filter-bar select:focus{border-color:var(--accent)}
@@ -269,6 +328,7 @@ tbody tr.pick-tr.picked:hover{background:#dde9fa}
   <button class="tab-btn"        data-tab="others" onclick="switchTab('others')">🔍 타병원</button>
   <button class="tab-btn" id="tab-btn-ai" hidden data-tab="ai" onclick="switchTab('ai')">🤖 AI 분석</button>
   <button class="tab-btn" id="tab-btn-press" hidden data-tab="press"  onclick="switchTab('press')">📣 보도자료 게재율</button>
+  <button class="tab-btn" id="tab-btn-monthly" hidden data-tab="monthly" onclick="switchTab('monthly')">📅 월간 리포트</button>
 </nav>
 
 <div class="filter-bar" id="filter-bar">
@@ -351,6 +411,39 @@ tbody tr.pick-tr.picked:hover{background:#dde9fa}
     <div class="table-wrap" id="table-press"></div>
   </div>
 
+  <!-- ⑧ 월간 리포트 탭 (개발 버전 전용 — 보도자료 목록이 개발본에만 있다) -->
+  <div id="panel-monthly" class="tab-panel">
+    <div class="notice notice-keep">📅 보직자에게 보내는 <b>한 장짜리 월간 홍보 실적 카드</b>를 만듭니다. 숫자와 후보 목록은 자동으로 채우되 <b>고르고 다듬는 것은 사람</b>입니다 — 건수로 줄을 세우면 그달의 사건·사고가 올라오기 때문입니다. 내려받는 파일은 <b>외부 파일을 하나도 쓰지 않는 단일 HTML</b>이라 폐쇄망 PC에서 파일만 열면 그대로 뜨고, 링크도 살아 있습니다.</div>
+    <div class="mo-guide">
+      <button class="mo-guide-btn" id="mo-guide-btn" onclick="toggleGuide()">
+        <span id="mo-guide-mark">▸</span> 📖 사용설명서 — 만드는 순서 한 장</button>
+      <a class="mo-guide-open" href="./monthly-guide.svg" target="_blank" rel="noreferrer"
+         title="새 탭에서 열어 저장하거나 인쇄할 수 있습니다">새 탭에서 열기 ↗</a>
+      <div id="mo-guide-box" hidden>
+        <img src="./monthly-guide.svg" alt="월간 홍보 실적 카드 만드는 순서 — 1단계 보고용 탭에서 건수 확정, 2단계 월간 리포트 탭에서 카드 만들기, 3단계 메일로 보내기">
+      </div>
+    </div>
+    <div class="mo-form">
+      <div class="mo-row1">
+        <label>대상 월 <input type="month" id="mo-month"></label>
+        <button class="mo-btn" onclick="renderMonthly()">↻ 다시 뽑기</button>
+        <span class="mo-note" id="mo-note"></span>
+      </div>
+      <div class="mo-warn">⚠️ 아래 네 숫자는 <b>AI가 실적에서 뺄 기사로 본 것을 제외한</b> 건수입니다.
+        대시보드가 '실적에 쓸 기사'까지 골라 주지는 못하므로 <b>어림값</b>입니다 —
+        보고에 적을 숫자는 <b>📑 서울아산병원-보고용 탭에서 그달 전체 목록을 먼저 확인한 뒤</b>
+        여기서 손으로 고치세요.</div>
+      <div class="mo-stats" id="mo-stats"></div>
+      <div class="mo-picks" id="mo-picks"></div>
+      <div class="mo-row1" style="margin-top:14px">
+        <button class="mo-btn primary" onclick="monthlyBuild()">🖼️ 카드 만들기 / 새로고침</button>
+        <button class="mo-btn" onclick="monthlyDownloadHTML()">💾 HTML 파일 받기</button>
+        <span class="mo-note">받은 파일 안에서도 글자를 고치고 PNG로 저장할 수 있습니다.</span>
+      </div>
+    </div>
+    <iframe id="mo-preview" title="월간 카드 미리보기"></iframe>
+  </div>
+
   <!-- ⑦ AI 분석 탭 (개발 버전 전용) -->
   <div id="panel-ai" class="tab-panel">
     <div class="notice notice-keep">🤖 수집한 기사 제목·요약을 Claude 경량 모델(Haiku)에게 보여 주고 판정을 받은 결과입니다. <b>아직 사람이 만든 실적·게시글과 대조하지 않은 시험 단계</b>라 참고용으로만 보세요. 날짜를 지정하지 않으면 최근 7일을 보여 줍니다.</div>
@@ -418,7 +511,7 @@ const IS_DEV = false;
 
 if (IS_DEV) {
   document.title = '[개발] ' + document.title;
-  for (const id of ['dev-badge', 'dev-notice', 'tab-btn-press', 'secret-badge']) {
+  for (const id of ['dev-badge', 'dev-notice', 'tab-btn-press', 'tab-btn-monthly', 'secret-badge']) {
     const el = document.getElementById(id);
     if (el) el.hidden = false;
   }
@@ -1048,7 +1141,8 @@ function switchTab(tab) {
   currentTab = tab;
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-'+tab));
-  document.getElementById('filter-bar').style.display = 'flex';
+  // 월간 리포트 탭은 자체 월 선택을 쓰므로 공통 필터바를 숨긴다
+  document.getElementById('filter-bar').style.display = (tab === 'monthly') ? 'none' : 'flex';
   document.getElementById('excel-label').textContent =
     tab === 'paper' ? '지면모음 엑셀 다운로드' : tab === 'cast' ? '방송모음 엑셀 다운로드'
     : tab === 'report' ? '보고용 엑셀 다운로드'
@@ -1066,6 +1160,7 @@ function renderCurrent() {
   else if (currentTab === 'report') renderReport();
   else if (currentTab === 'press')  renderPress();
   else if (currentTab === 'ai')     renderAI();
+  else if (currentTab === 'monthly') renderMonthly();
 }
 
 function updateKeywordOptions(tab) {
@@ -3821,6 +3916,658 @@ function closeModalDirect() {
 
 // ESC 키로 닫기
 document.addEventListener('keydown', e => { if(e.key==='Escape') closeModalDirect(); });
+
+// ══ 월간 홍보 실적 카드 (개발 버전 전용) ═══════════════════════════════════
+// 보직자에게 매달 보내는 한 장짜리 카드를 만든다.
+//
+// **내려받는 파일은 외부 파일을 하나도 쓰지 않습니다** — 사내 폐쇄망 PC에서 파일만
+// 열어도 그대로 떠야 하기 때문입니다. CDN·웹폰트·이미지가 없고, 장식은 코드로 그린
+// SVG, 글꼴은 윈도우에 기본으로 있는 것만 씁니다. 그 파일 안에 편집·저장 기능도
+// 같이 들어가므로, 받은 뒤 대시보드 없이도 글자를 고칠 수 있습니다.
+//
+// 미리보기는 그 **똑같은 문자열**을 iframe srcdoc에 넣어 띄웁니다 — 화면과 파일이
+// 어긋날 수 없게 한 것입니다.
+//
+// **자동 순위를 그대로 쓰면 안 됩니다.** 건수로 줄을 세우면 그달의 사건·사고가
+// 올라옵니다 — 2026-11 방송 32건은 전부 한학자 병보석 기사였고(부정 28·중립 4·긍정 0),
+// '오늘의 이슈' 1~3위도 사망 사건·기업 인수·보석 취소였습니다. 그래서 후보는
+// **AI 논조로 거른 뒤** 보여 주고, 고르는 것은 사람이 합니다.
+
+const MO_STAT_KEYS = ['보도자료', '온라인 기사', '지면 기사', '방송'];
+let moData = null;     // 지금 화면에 뿌려 둔 후보들
+let moHTML = '';       // 마지막으로 만든 카드 파일 내용
+
+function moDefaultYM() {
+  const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - 1);
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+}
+function moRange(ym) {
+  const [y, m] = ym.split('-').map(Number);
+  const last = new Date(y, m, 0).getDate();
+  return [`${ym}-01`, `${ym}-${String(last).padStart(2, '0')}`];
+}
+
+// 공통 필터바 값을 잠깐 그달로 바꿔 보고용 섹션을 얻은 뒤 되돌린다.
+// 섹션 판정을 여기에 다시 베끼지 않으려는 것 — 베끼면 반드시 어긋납니다.
+// 공통 필터바 값을 잠깐 그달로 바꿨다 되돌립니다. 섹션 판정을 여기 다시 베끼지 않으려는 것입니다.
+// **`AI 제외 기사 숨기기`만 켠 상태로 셉니다**(MO_ON) — 그냥 세면 실적에 안 쓸 기사까지
+// 들어가 숫자가 부풀기 때문입니다(2026-10 온라인 772 → 497). 그래도 어림값이라, 숫자 위에
+// '보고용 탭에서 전체 목록을 먼저 확인하라'고 적어 두었습니다.
+const MO_ON = ['hide-ai-out'];
+function moWithMonth(ym, fn, on) {
+  const ids = ['date-from','date-to','keyword-filter','search-input'];
+  const chk = ['beat-only','perf-only','hide-suspect','hide-ai-out','show-unpaged'];
+  const want = on || [];
+  const saved = {};
+  for (const id of ids) { const el = document.getElementById(id); saved[id] = el.value; }
+  for (const id of chk) { const el = document.getElementById(id); saved[id] = el.checked; el.checked = want.includes(id); }
+  const [a, b] = moRange(ym);
+  document.getElementById('date-from').value = a;
+  document.getElementById('date-to').value = b;
+  document.getElementById('keyword-filter').value = '';
+  document.getElementById('search-input').value = '';
+  try { return fn(a, b); }
+  finally {
+    for (const id of ids) document.getElementById(id).value = saved[id];
+    for (const id of chk) document.getElementById(id).checked = saved[id];
+  }
+}
+
+// 기사 링크로 행을 되찾는 표 (AI 이슈가 링크만 들고 있어서 필요합니다)
+let moLinkMap = null;
+function moRowByLink(u) {
+  if (!moLinkMap) {
+    moLinkMap = new Map();
+    for (const r of allData) {
+      const a = (r['언론사원문'] || '').trim(), b = (r['네이버링크'] || '').trim();
+      if (a) moLinkMap.set(a, r);
+      if (b) moLinkMap.set(b, r);
+    }
+  }
+  return moLinkMap.get((u || '').trim());
+}
+
+function moGather(ym) {
+  const [a, b] = moRange(ym);
+  const grab = () => {
+    const secs = {};
+    for (const s of getReportSections().sections) secs[s.key] = s.items.map(x => x.r);
+    return secs;
+  };
+  // 두 벌을 뽑습니다.
+  //   perf — `AI 제외 기사 숨기기`를 켠 것. **숫자 네 칸과 후보 목록이 모두** 이걸 씁니다
+  //   out  — 안 거른 것. **안내 문구에 적을 '몇 건을 뺐는지'** 에만 씁니다
+  // 숫자와 목록은 **반드시 같은 기준**이어야 합니다 — 위에 1건이라고 적혀 있는데 아래에
+  // 4줄이 보이면 어느 쪽이 맞는지 알 수 없습니다.
+  const out  = moWithMonth(ym, grab, []);
+  const perf = moWithMonth(ym, grab, MO_ON);
+  const linkOf = r => (r['언론사원문'] || r['네이버링크'] || '');
+
+  // ① 보도자료 — 게재 건수 순. 이건 자동 순위를 그대로 써도 됩니다
+  //    링크는 기사가 아니라 **우리 뉴스룸 글**로 갑니다(moNewsroom) — 보직자가 눌렀을 때
+  //    남의 기사가 아니라 우리가 낸 원문이 떠야 하기 때문입니다. 못 찾으면 기사로 떨어집니다.
+  const press = [];
+  for (const [it, hits] of pressAssignments()) {
+    if (it['날짜'] >= a && it['날짜'] <= b) {
+      press.push({ text: it['제목'], n: hits.length, meta: it['날짜'].slice(5),
+                   href: moNewsroom(it) || (hits.length ? linkOf(hits[0].r) : '') });
+    }
+  }
+  press.sort((x, y) => y.n - x.n);
+
+  // ② 주요 기사 — AI '오늘의 이슈' 중 부정이 하나도 없고 긍정이 절반 이상인 것만.
+  //    묶음 제목이 이미 한 문장으로 다듬어져 있어 카드 문구로 쓰기 좋습니다
+  const issues = [];
+  for (const [day, v] of Object.entries((aiData || {})['이슈'] || {})) {
+    if (day < a || day > b) continue;
+    for (const it of (v['이슈'] || [])) {
+      const links = it['기사'] || [];
+      const tones = links.map(u => (aiOf(moRowByLink(u) || {}) || {}).t).filter(Boolean);
+      const pos = tones.filter(t => t === '긍정').length;
+      const neg = tones.filter(t => t === '부정').length;
+      if (neg > 0 || pos < Math.max(2, tones.length * 0.5)) continue;
+      issues.push({ text: it['제목'], href: links[0] || '', n: links.length, meta: day.slice(5) });
+    }
+  }
+  issues.sort((x, y) => y.n - x.n);
+
+  // ③ 주요 방송 — 위 숫자와 같은 묶음(perf)에서 **부정만 더** 뺍니다.
+  //    긍정만 남기면 아무것도 안 남습니다 — 10월 건강 리포트 9건이 전부 '중립'입니다.
+  //    긍정은 앞으로 당겨 둡니다.
+  const casts = (perf['asan-cast'] || [])
+    .filter(r => (aiOf(r) || {}).t !== '부정')
+    .map(r => ({ text: mediaOf(r) + ' – ' + (r['제목'] || ''), href: linkOf(r), n: 0,
+                 meta: (r['날짜'] || '').slice(5), tone: (aiOf(r) || {}).t || '' }))
+    .sort((x, y) => (y.tone === '긍정') - (x.tone === '긍정'));
+  // 안내에 적을 '원래 몇 건이었나'. 거르기 전 묶음에서 셉니다
+  const castAll = (out['asan-cast'] || []).length;
+  const castNeg = (out['asan-cast'] || []).filter(r => (aiOf(r) || {}).t === '부정').length;
+
+  return {
+    ym, press, issues, casts, castNeg, castAll,
+    stats: {
+      '보도자료':   pressData.filter(p => p['날짜'] >= a && p['날짜'] <= b).length,
+      '온라인 기사': (perf['asan-online'] || []).length,
+      '지면 기사':   (perf['asan-print']  || []).length,
+      '방송':        (perf['asan-cast']   || []).length,
+    }
+  };
+}
+
+// 뺀 부정 건수를 안내에 적습니다 — 2026-11처럼 그달 방송 32건 중 28건이 부정(한학자 병보석)인
+// 달은 남은 중립도 같은 사건일 수 있어, 기본 체크를 믿지 말고 눈으로 봐야 합니다.
+function moCastHint() {
+  const all = moData.castAll || 0, left = (moData.casts || []).length, neg = moData.castNeg || 0;
+  const cut = all - left;
+  const tail = '. EBS 교양처럼 수집 안 되는 것은 직접 추가하세요';
+  if (!cut) return '방송에 나간 꼭지' + tail;
+  const head = '이달 방송 ' + all + '건 중 ' + cut + '건을 뺐습니다'
+    + (neg ? ' (AI가 부정으로 본 것 ' + neg + '건 포함)' : ' (AI가 실적에서 뺀 것)');
+  // 뺀 것이 남은 것보다 많으면 남은 것도 같은 사건일 수 있다 — 2026-11이 그랬습니다
+  return (cut >= left ? '⚠️ ' : '') + head
+    + (cut >= left ? '. 남은 것도 같은 사건일 수 있으니 꼭 눈으로 보세요' : '') + tail;
+}
+
+// 시트의 보도자료를 **병원 뉴스룸(news.amc.seoul.kr)의 그 글**과 맞춰 주소를 얻습니다.
+// hospital_press.py가 받아 둔 docs/hospital_press.json의 세 번째 칸이 그 주소입니다.
+//
+// **제목으로는 못 맞춥니다.** 시트는 팀 안에서 쓰는 줄임말이고 뉴스룸은 보도자료 제목
+// 그대로라 같은 건인데도 글자가 거의 안 겹칩니다 —
+//   `인사 - 의료원장, 병원장`      ↔ `아산의료원장 박승일, 서울아산병원장 이제환`  (0.25)
+//   `혈액암 환자 대상 재활치료 효과` ↔ `혈액암 환자도 안전하게 재활치료, 횟수 늘수록…`  (0.25)
+//   `전인호교수 아부다비 초청 행사`  ↔ `UAE 아부다비 보건부 초청 '퓨처 헬스 서밋' 참석`  (0.33)
+// 문턱을 0.4로 두면 이 다섯 건이 전부 기사 링크로 떨어졌습니다.
+//
+// **대신 날짜로 맞춥니다.** 시트의 `날짜`는 실제 배포일이고 뉴스룸도 그날 올립니다.
+// 다만 '시트에는 있는데 뉴스룸엔 안 올린 보도자료'가 있어(같은 기간 시트 69 / 뉴스룸 61)
+// 같은 날 둘이 겹치면 엉뚱한 글에 붙을 수 있습니다. 그래서 **하루 안에서 한 건씩 짝지어**
+// (닮은 순으로 1:1) 남는 쪽은 그냥 비워 둡니다. 짝이 없으면 기사 링크로 떨어집니다.
+const MO_NR_SIM = 0.4;     // 날짜가 벌어졌을 때 요구하는 닮음 — officialPress와 같은 값
+const MO_NR_NEAR = 1;      // 이 안쪽이면 닮음을 안 봅니다 (엠바고·주말로 하루 밀림)
+const MO_NR_FAR = 4;       // 여기까지만 봅니다
+let moNrMap = null;        // 보도자료키 → 뉴스룸 주소
+function moNewsroomMap() {
+  if (moNrMap) return moNrMap;
+  const list = (pressBoard && pressBoard['보도자료'] && pressBoard['보도자료']['아산']) || [];
+  const board = list.filter(x => x[2]);
+  // 둘 중 하나라도 아직 안 왔으면 **캐시에 굳히지 않습니다** — 다음에 다시 만듭니다
+  if (!board.length || typeof pressData === 'undefined' || !pressData || !pressData.length) return {};
+  moNrMap = {};
+  const pairs = [];
+  pressData.forEach((it, pi) => {
+    board.forEach(([ymd, raw], bi) => {
+      const gap = Math.abs(dayDiff(it['날짜'] || '', ymd));
+      if (gap > MO_NR_FAR) return;
+      const sim = prSim(it['제목'] || '', pressBoardTitle(raw), '아산');
+      if (gap > MO_NR_NEAR && sim < MO_NR_SIM) return;
+      // 같은 날이면 닮음이 0이어도 후보다. 날짜가 가까울수록, 닮을수록 먼저 가져간다
+      pairs.push({ pi, bi, score: sim + (MO_NR_FAR - gap) });
+    });
+  });
+  pairs.sort((x, y) => y.score - x.score);
+  const usedP = new Set(), usedB = new Set();
+  for (const q of pairs) {
+    if (usedP.has(q.pi) || usedB.has(q.bi)) continue;
+    usedP.add(q.pi); usedB.add(q.bi);
+    moNrMap[pressKeyOf(pressData[q.pi])] = board[q.bi][2];
+  }
+  return moNrMap;
+}
+function moNewsroom(item) { return moNewsroomMap()[pressKeyOf(item)] || ''; }
+function renderMonthly() {
+  const sel = document.getElementById('mo-month');
+  if (!sel.value) sel.value = moDefaultYM();
+  const ym = sel.value;
+  if (!pressData.length) {
+    document.getElementById('mo-note').textContent = '보도자료 목록(press_releases.json)이 없어 보도자료 칸은 비어 있습니다.';
+  }
+  moData = moGather(ym);
+
+  document.getElementById('mo-stats').innerHTML = MO_STAT_KEYS.map(k =>
+    `<div class="mo-stat"><span>${k}</span><input type="number" id="mo-n-${MO_STAT_KEYS.indexOf(k)}" value="${moData.stats[k]}"></div>`).join('');
+
+  const grp = (key, title, hint) => `<div class="mo-grp"><h4>${title}<em>${hint}</em>
+        <label class="mo-all"><input type="checkbox" id="mo-all-${key}"
+          onchange="monthlyAll('${key}', this.checked)">전체</label>
+        <button onclick="monthlyAdd('${key}')">+ 직접 추가</button></h4>
+      <div class="mo-head" id="mo-head-${key}">${moHeadHTML(key)}</div>
+      <div id="mo-list-${key}">${moRowsHTML(key)}</div></div>`;
+
+  // 처음 켜 둘 줄은 **뽑은 차례대로**(보도자료·기사는 게재 건수 순, 방송은 논조 순)
+  // 정합니다. 날짜순으로 보고 있어도 켜지는 것은 늘 같아야 하기 때문입니다.
+  moPreset('press', 5); moPreset('issues', 5); moPreset('casts', 2);
+  moApplySort('press'); moApplySort('issues'); moApplySort('casts');
+
+  document.getElementById('mo-picks').innerHTML =
+      grp('press',  '주요 보도자료', '그대로 써도 됩니다 — 머릿말에서 차례를 바꿀 수 있습니다')
+    + grp('issues', '주요 기사',     'AI가 부정 없이 긍정으로 본 이슈만 추렸습니다')
+    + grp('casts',  '주요 방송',     moCastHint());
+
+  ['press', 'issues', 'casts'].forEach(monthlySync);
+  document.getElementById('mo-note').textContent =
+    `${ym} · 보도자료 후보 ${moData.press.length} · 기사 후보 ${moData.issues.length} · 방송 후보 ${moData.casts.length}`;
+  monthlyBuild();
+}
+
+// 묶음마다의 정렬. null이면 **뽑은 차례 그대로**입니다 — 보도자료·기사는 게재 건수
+// 내림차순, 방송은 논조 순(긍정 먼저)이라 그것이 이미 쓸 만한 차례입니다.
+// dir: -1 내림차순 · 1 오름차순. 날짜는 같은 달 안이라 'MM-DD' 글자 비교로 충분합니다.
+let moSort = { press: {by:'n', dir:-1}, issues: {by:'n', dir:-1}, casts: null };
+
+function moPreset(key, n) { (moData[key] || []).forEach((it, i) => { it.on = i < n; }); }
+
+function moApplySort(key) {
+  const st = moSort[key], list = moData[key] || [];
+  if (!st) return;
+  const v = it => st.by === 'n' ? (it.n || 0) : (it.meta || '');
+  const hand = it => (it.meta === '직접' ? 1 : 0);   // 직접 넣은 줄은 늘 맨 아래
+  list.sort((a, b) => {
+    if (hand(a) !== hand(b)) return hand(a) - hand(b);
+    const x = v(a), y = v(b);
+    if (x < y) return -st.dir;
+    if (x > y) return st.dir;
+    return (a.meta || '').localeCompare(b.meta || '');   // 같으면 날짜로 가른다
+  });
+}
+
+// 머릿말 — 날짜·건수 단추. 건수가 없는 묶음(방송)에는 건수 단추를 안 답니다
+function moHeadHTML(key) {
+  const st = moSort[key] || {};
+  const hasN = (moData[key] || []).some(it => it.n);
+  const btn = (by, label) => {
+    const on = st.by === by;
+    const mark = on ? (st.dir < 0 ? ' ▼' : ' ▲') : ' ⇅';
+    return `<button class="mo-sort${on ? ' on' : ''}" onclick="monthlySort('${key}','${by}')"
+      title="${on ? (st.dir < 0 ? '내림차순' : '오름차순') + ' — 누르면 뒤집습니다' : label + '순으로 정렬'}">${label}${mark}</button>`;
+  };
+  return `<span class="lbl">정렬</span>${btn('date', '날짜')}${hasN ? btn('n', '건수') : ''}`
+       + `<span class="ttl">${(moData[key] || []).length}건 · 체크한 줄만 카드에 들어갑니다</span>`;
+}
+
+function moRowsHTML(key) {
+  const list = moData[key] || [];
+  if (!list.length) return '<div class="mo-item"><span class="cnt">—</span>'
+    + '<span style="font-size:12.5px;color:var(--muted)">후보가 없습니다. 직접 추가하세요.</span></div>';
+  return list.map((it, i) => `
+      <div class="mo-item">
+        <label class="mo-hit">
+          <input type="checkbox" data-g="${key}" data-i="${i}" ${it.on ? 'checked' : ''}
+                 onchange="monthlySync('${key}')">
+          <span class="cnt">${it.meta}${it.n ? ' · ' + it.n + '건' : ''}</span>
+        </label>
+        <input type="text" data-gt="${key}" data-i="${i}" value="${aiEsc(it.text)}">
+        ${it.href ? `<a href="${aiEsc(it.href)}" target="_blank" rel="noreferrer" title="${aiEsc(it.href)}">원문</a>` : ''}
+      </div>`).join('');
+}
+
+// 화면에서 고친 체크·문구를 객체에 되담습니다 — 다시 그려도 잃지 않게
+function moSyncBack(key) {
+  (moData[key] || []).forEach((it, i) => {
+    const cb = document.querySelector(`#mo-list-${key} input[data-g="${key}"][data-i="${i}"]`);
+    const tx = document.querySelector(`#mo-list-${key} input[data-gt="${key}"][data-i="${i}"]`);
+    if (cb) it.on = cb.checked;
+    if (tx) it.text = tx.value;
+  });
+}
+
+function monthlySort(key, by) {
+  moSyncBack(key);
+  const st = moSort[key];
+  moSort[key] = (st && st.by === by) ? {by, dir: -st.dir}
+              : {by, dir: by === 'n' ? -1 : -1};   // 처음 누르면 둘 다 내림차순(최신·많은 순)
+  moApplySort(key);
+  document.getElementById('mo-head-' + key).innerHTML = moHeadHTML(key);
+  document.getElementById('mo-list-' + key).innerHTML = moRowsHTML(key);
+  monthlySync(key);
+  monthlyBuild();
+}
+
+// 사용설명서 펼치기·접기. `hidden` 속성을 켜고 끕니다 —
+// 이 파일은 `[hidden]{display:none !important}`이라 style.display로 보이게 할 수 없습니다
+function toggleGuide() {
+  const box = document.getElementById('mo-guide-box');
+  box.hidden = !box.hidden;
+  document.getElementById('mo-guide-mark').textContent = box.hidden ? '▸' : '▾';
+}
+
+// 머리글의 '전체' — 그 묶음을 통째로 켜고 끈다
+function monthlyAll(key, on) {
+  document.querySelectorAll(`#mo-list-${key} input[data-g="${key}"]`).forEach(c => { c.checked = on; });
+  monthlySync(key);
+}
+// 낱개를 건드렸을 때 머리글을 맞춘다. 일부만 켜져 있으면 indeterminate
+function monthlySync(key) {
+  const head = document.getElementById('mo-all-' + key);
+  if (!head) return;
+  const all = [...document.querySelectorAll(`#mo-list-${key} input[data-g="${key}"]`)];
+  const on = all.filter(c => c.checked).length;
+  head.checked = all.length > 0 && on === all.length;
+  head.indeterminate = on > 0 && on < all.length;
+}
+
+// 손으로 한 줄 더 넣기 (EBS 교양 꼭지처럼 수집에 없는 것)
+function monthlyAdd(key) {
+  const list = moData[key];
+  list.push({ text: '', href: '', n: 0, meta: '직접', on: true });
+  const i = list.length - 1;
+  const box = document.getElementById('mo-list-' + key);
+  const div = document.createElement('div');
+  div.className = 'mo-item';
+  div.innerHTML = `<label class="mo-hit">
+      <input type="checkbox" data-g="${key}" data-i="${i}" checked onchange="monthlySync('${key}')">
+      <span class="cnt">직접</span>
+    </label>
+    <input type="text" data-gt="${key}" data-i="${i}" placeholder="예: EBS 귀하신 몸 – 탄수화물 중독" value="">
+    <a href="#" onclick="monthlyLink(this,'${key}',${i});return false">주소</a>`;
+  box.appendChild(div);
+  monthlySync(key);
+  div.querySelector('input[type=text]').focus();
+}
+function monthlyLink(el, key, i) {
+  const v = prompt('링크 주소', moData[key][i].href || '');
+  if (v !== null) { moData[key][i].href = v.trim(); el.title = v.trim(); }
+}
+
+function monthlyPicked(key) {
+  const out = [];
+  document.querySelectorAll(`#mo-list-${key} input[type=checkbox]`).forEach(cb => {
+    if (!cb.checked) return;
+    const i = +cb.dataset.i;
+    const txt = document.querySelector(`#mo-list-${key} input[data-gt="${key}"][data-i="${i}"]`);
+    const text = (txt ? txt.value : moData[key][i].text).trim();
+    if (text) out.push({ text, href: moData[key][i].href || '' });
+  });
+  return out;
+}
+
+function monthlyBuild() {
+  if (!moData) return;
+  const stats = MO_STAT_KEYS.map((k, i) => {
+    const el = document.getElementById('mo-n-' + i);
+    return { k, v: el ? el.value : moData.stats[k] };
+  });
+  moHTML = monthlyCardHTML({
+    ym: moData.ym,
+    press: monthlyPicked('press'),
+    issues: monthlyPicked('issues'),
+    casts: monthlyPicked('casts'),
+    stats
+  });
+  document.getElementById('mo-preview').srcdoc = moHTML;
+}
+
+function monthlyDownloadHTML() {
+  if (!moHTML) monthlyBuild();
+  const m = +moData.ym.split('-')[1];
+  const name = `서울아산병원 ${m}월 홍보 실적.html`;
+  const url = URL.createObjectURL(new Blob([moHTML], { type: 'text/html;charset=utf-8' }));
+  const a = document.createElement('a');
+  a.href = url; a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  document.getElementById('mo-note').textContent = name + ' 을 받았습니다. 그 파일만 보내도 그대로 열립니다.';
+}
+
+// ── 카드 파일 만들기 ────────────────────────────────────────────────────────
+// 돌려주는 것은 **완결된 HTML 문서 한 개**입니다. 바깥 파일을 안 쓰므로
+// 메일에 첨부해 보내면 받는 쪽에서 그냥 열립니다.
+// CSS에 자식 선택자(꺾쇠)와 앰퍼샌드를 쓰지 마세요 — 그 파일이 자기 자신을
+// PNG로 바꿀 때 XML로 직렬화돼서 깨집니다.
+function monthlyCardHTML(o) {
+  const month = +o.ym.split('-')[1];
+  const E = aiEsc;
+  const DOT = '<span class="dot"></span>';
+  const rows = list => (list.length ? list : [{text:'(내용을 적어 주세요)', href:''}]).map(it =>
+      '<div class="row">' + DOT
+    + (it.href ? '<a class="row-text" href="' + E(it.href) + '" target="_blank" rel="noreferrer">' + E(it.text) + '</a>'
+               : '<span class="row-text">' + E(it.text) + '</span>')
+    + '<button class="rowdel" title="줄 지우기">\u00d7</button></div>').join('\n      ');
+  const box = (label, list) =>
+      '<div class="box"><div class="box-label">' + label + '</div>\n      '
+    + rows(list) + '\n      <button class="addrow">+ 줄 추가</button></div>';
+  const stat = s => '<div class="stat"><div class="stat-k">' + E(s.k) + '</div>'
+    + '<div class="stat-v" data-edit>' + E(String(s.v)) + '<small>건</small></div></div>';
+
+  const CSS = `
+.card {
+  --deep:#14543F; --mid:#2E7D5B; --line:#CFE3D6; --accent:#ED7D23; --ink:#143A2C;
+  width:640px; box-sizing:border-box; position:relative; overflow:hidden;
+  background:#fff; padding:34px 34px 20px;
+  font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif;
+  color:var(--ink); -webkit-font-smoothing:antialiased;
+}
+.brandbar { width:34px; height:5px; border-radius:3px; background:var(--accent); margin-bottom:9px; }
+.brand { font-size:17px; font-weight:800; color:var(--deep); letter-spacing:-0.3px; }
+/* display:table 이라 글자 폭만큼만 차지합니다 — 밑줄이 제목 길이를 그대로 따라갑니다.
+   inline-block으로 하면 줄 높이만큼 아래에 빈 틈이 생깁니다 */
+.titlewrap { display:table; margin-bottom:26px; }
+.title { font-size:46px; font-weight:800; color:var(--deep); letter-spacing:-1.6px; margin:4px 0 6px; line-height:1.12; }
+.title-rule { width:100%; height:8px; border-radius:4px; background:#BFE2CE; }
+.box { position:relative; border:1.6px solid var(--line); border-radius:18px; padding:26px 20px 14px; margin-bottom:17px; }
+.box-label { position:absolute; top:-14px; left:18px; background:var(--deep); color:#fff;
+             font-size:13px; font-weight:800; letter-spacing:-0.3px; padding:5px 15px; border-radius:14px; }
+.row { display:flex; align-items:flex-start; gap:9px; padding:7px 4px; border-radius:9px; }
+.dot { flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--accent); margin-top:7px; }
+.row-text { flex:1 1 auto; font-size:15.5px; font-weight:700; letter-spacing:-0.5px;
+            line-height:1.35; color:var(--ink); text-decoration:none; }
+a.row-text:hover { color:var(--mid); text-decoration:underline; }
+.stats-label { display:inline-block; background:var(--deep); color:#fff; font-size:13px;
+               font-weight:800; padding:5px 15px; border-radius:14px; margin-left:4px; }
+.stats { display:flex; border:1.6px solid var(--line); border-radius:18px; margin-top:-12px; padding:20px 8px 16px; }
+.stat { flex:1 1 0; text-align:center; position:relative; }
+.stat + .stat::before { content:""; position:absolute; left:0; top:6px; bottom:6px; width:1.3px; background:var(--line); }
+.stat-k { font-size:13px; font-weight:700; color:#5E7A6C; letter-spacing:-0.3px; }
+.stat-v { font-size:29px; font-weight:800; color:var(--mid); letter-spacing:-1px; margin-top:5px; }
+.stat-v small { font-size:15px; font-weight:800; margin-left:1px; }
+.foot { text-align:center; font-size:14.5px; font-weight:800; color:var(--deep); letter-spacing:-0.4px; margin-top:22px; padding-bottom:10px; }
+.card.edit .row-text, .card.edit .stat-v, .card.edit .title, .card.edit .brand, .card.edit .foot {
+  outline:1.4px dashed #9BC7AE; outline-offset:3px; border-radius:4px; }
+.card.edit .rowdel { display:inline-flex; }
+.rowdel { display:none; flex:0 0 auto; width:19px; height:19px; align-items:center; justify-content:center;
+          border:none; background:#F3D7D7; color:#A33; border-radius:50%; cursor:pointer; font-size:13px; font-weight:800; line-height:1; }
+.addrow { display:none; margin:5px 0 2px 4px; border:1.3px dashed var(--line); background:#fff;
+          color:#5E7A6C; font-size:12px; font-weight:700; border-radius:9px; padding:4px 11px; cursor:pointer; }
+.card.edit .addrow { display:inline-block; }
+`;
+
+  const SCRIPT = `
+/* 받은 뒤 대시보드 없이도 고칠 수 있게, 편집·저장 기능을 파일 안에 넣어 둡니다. */
+var card = document.getElementById('card');
+var msg  = document.getElementById('msg');
+var DOT = '<span class="dot"></span>';
+var editing = false;
+function setEdit(on) {
+  editing = on;
+  card.classList.toggle('edit', on);
+  document.getElementById('btn-edit').classList.toggle('on', on);
+  card.querySelectorAll('[data-edit], .row-text').forEach(function (el) {
+    if (on) el.setAttribute('contenteditable', 'true'); else el.removeAttribute('contenteditable');
+  });
+  msg.textContent = on ? '글자를 눌러 고치세요. 링크 주소는 Ctrl을 누른 채 누르면 바꿉니다.'
+                       : '편집을 껐습니다. 저장하면 지금 모습 그대로 담깁니다.';
+}
+document.getElementById('btn-edit').onclick = function () { setEdit(!editing); };
+card.addEventListener('click', function (e) {
+  var a = e.target.closest('a.row-text');
+  if (a && editing && !e.ctrlKey) e.preventDefault();
+  if (a && editing && e.ctrlKey) {
+    e.preventDefault();
+    var v = prompt('링크 주소', a.getAttribute('href') || '');
+    if (v !== null) a.setAttribute('href', v.trim());
+  }
+  var del = e.target.closest('.rowdel');
+  if (del) del.closest('.row').remove();
+  var add = e.target.closest('.addrow');
+  if (add) {
+    var row = document.createElement('div');
+    row.className = 'row';
+    row.innerHTML = DOT + '<a class="row-text" href="#" target="_blank" rel="noreferrer">새 항목</a>'
+                  + '<button class="rowdel" title="줄 지우기">\u00d7</button>';
+    add.before(row);
+    if (editing) row.querySelector('.row-text').setAttribute('contenteditable', 'true');
+    row.querySelector('.row-text').focus();
+  }
+});
+function moSave(blob, name) {
+  var url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = name; a.click();
+  setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+}
+function moName() { return (card.querySelector('.title').textContent.trim() || '홍보 실적'); }
+document.getElementById('btn-html').onclick = function () {
+  var was = editing; setEdit(false);
+  var clone = document.documentElement.cloneNode(true);
+  clone.querySelectorAll('[contenteditable]').forEach(function (el) { el.removeAttribute('contenteditable'); });
+  moSave(new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' }), moName() + '.html');
+  if (was) setEdit(true);
+  msg.textContent = '저장했습니다. 이 파일만 보내도 그대로 열립니다.';
+};
+/* 외부 라이브러리 없이 PNG로 — 카드를 SVG foreignObject에 담아 캔버스에 그립니다.
+   바깥 글꼴·이미지를 안 쓰기 때문에 이 방법이 그대로 통합니다. */
+document.getElementById('btn-png').onclick = function () {
+  var was = editing; setEdit(false);
+  var rect = card.getBoundingClientRect();
+  var w = Math.ceil(rect.width), h = Math.ceil(rect.height), scale = 2;
+  var css = document.getElementById('card-css').textContent;
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('.rowdel, .addrow').forEach(function (el) { el.remove(); });
+  var xml = new XMLSerializer().serializeToString(clone);
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '">'
+          + '<foreignObject x="0" y="0" width="' + w + '" height="' + h + '">'
+          + '<div xmlns="http://www.w3.org/1999/xhtml"><style>' + css + '</style>' + xml + '</div>'
+          + '</foreignObject></svg>';
+  var img = new Image();
+  img.onload = function () {
+    var cv = document.createElement('canvas');
+    cv.width = w * scale; cv.height = h * scale;
+    var ctx = cv.getContext('2d');
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height);
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    ctx.drawImage(img, 0, 0);
+    cv.toBlob(function (b) { moSave(b, moName() + '.png'); });
+    msg.textContent = 'PNG로 저장했습니다 (가로 ' + (w * scale) + 'px).';
+    if (was) setEdit(true);
+  };
+  img.onerror = function () {
+    msg.textContent = '이미지 저장이 안 됩니다 — 윈도우 캡처 도구(Win+Shift+S)를 쓰세요.';
+    if (was) setEdit(true);
+  };
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+};
+/* 메일 본문에 붙여넣을 코드 — 메일 편집기가 <style>과 <script>를 지우므로
+   꾸밈을 칸마다 style 속성으로 직접 박고, 표로만 짭니다. SVG 장식은 뺍니다. */
+function mailEsc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function buildMailHTML() {
+  var F = "font-family:'맑은 고딕','Malgun Gothic',AppleGothic,sans-serif";
+  var T = function (x) { return mailEsc(String(x).replace(/\\s+/g, ' ').trim()); };
+  var gap = '<div style="height:20px;font-size:0;line-height:0">&nbsp;</div>';
+  var pill = function (txt) {
+    return '<div style="padding:0 0 6px 4px"><span style="font-size:13px;font-weight:bold;color:#ffffff;'
+         + 'background:#14543F;padding:4px 14px;border-radius:12px">' + T(txt) + '</span></div>';
+  };
+  var h = '<table cellpadding="0" cellspacing="0" border="0" style="width:640px;border-collapse:collapse;'
+        + 'background:#ffffff;' + F + ';color:#143A2C"><tr><td style="padding:28px 30px 26px">';
+  h += '<div style="width:34px;height:5px;background:#ED7D23;font-size:0;line-height:0">&nbsp;</div>';
+  h += '<div style="font-size:17px;font-weight:bold;color:#14543F;padding-top:10px">'
+     + T(card.querySelector('.brand').textContent) + '</div>';
+  h += '<div style="font-size:40px;font-weight:bold;color:#14543F;letter-spacing:-1.5px;line-height:1.18;'
+     + 'padding:3px 0 7px">' + T(card.querySelector('.title').textContent) + '</div>';
+  // 메일용 제목은 40px, 카드는 46px이라 잰 폭을 그만큼 줄여 적습니다
+  var tw = Math.round(card.querySelector('.titlewrap').getBoundingClientRect().width * 40 / 46) || 214;
+  h += '<div style="width:' + tw + 'px;height:8px;background:#BFE2CE;font-size:0;line-height:0">&nbsp;</div>';
+  card.querySelectorAll('.box').forEach(function (bx) {
+    h += gap + '<table cellpadding="0" cellspacing="0" border="0" style="width:640px;border-collapse:separate;'
+       + 'border:1px solid #CFE3D6;border-radius:16px"><tr><td style="padding:14px 18px 12px">';
+    h += pill(bx.querySelector('.box-label').textContent);
+    bx.querySelectorAll('.row').forEach(function (r) {
+      var el = r.querySelector('.row-text');
+      if (!el) return;
+      var txt = T(el.textContent), href = el.getAttribute('href') || '';
+      var inner = href ? '<a href="' + mailEsc(href) + '" style="color:#143A2C;text-decoration:none">' + txt + '</a>' : txt;
+      h += '<table cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse"><tr>'
+         + '<td width="16" valign="top" style="padding:13px 9px 0 0;font-size:0;line-height:0">'
+         + '<div style="width:7px;height:7px;background:#ED7D23;border-radius:4px;font-size:0;line-height:0">&nbsp;</div></td>'
+         + '<td style="font-size:15px;font-weight:bold;line-height:1.4;letter-spacing:-0.4px;padding:6px 0;'
+         + 'color:#143A2C">' + inner + '</td></tr></table>';
+    });
+    h += '</td></tr></table>';
+  });
+  h += gap + pill('월간 실적');
+  h += '<table cellpadding="0" cellspacing="0" border="0" style="width:640px;border-collapse:separate;'
+     + 'border:1px solid #CFE3D6;border-radius:16px"><tr>';
+  var st = card.querySelectorAll('.stat');
+  st.forEach(function (one, i) {
+    h += '<td align="center" style="width:' + Math.floor(100 / st.length) + '%;padding:16px 4px;'
+       + (i ? 'border-left:1px solid #CFE3D6;' : '') + '">'
+       + '<div style="font-size:13px;font-weight:bold;color:#5E7A6C">' + T(one.querySelector('.stat-k').textContent) + '</div>'
+       + '<div style="font-size:27px;font-weight:bold;color:#2E7D5B;letter-spacing:-1px;padding-top:5px">'
+       + T(one.querySelector('.stat-v').textContent) + '</div></td>';
+  });
+  h += '</tr></table>';
+  h += '<div style="text-align:center;font-size:14px;font-weight:bold;color:#14543F;padding-top:20px">'
+     + T(card.querySelector('.foot').textContent) + '</div>';
+  return h + '</td></tr></table>';
+}
+document.getElementById('btn-mail').onclick = function () {
+  var was = editing; setEdit(false);
+  var ta = document.getElementById('mailcode');
+  ta.value = buildMailHTML();
+  document.getElementById('mailwrap').hidden = false;
+  ta.focus(); ta.select();
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  msg.textContent = ok ? '메일 본문용 코드를 복사했습니다. 메일의 HTML 소스에 붙여넣으세요.'
+                       : '아래 글상자를 누르고 Ctrl+C 하세요.';
+  if (was) setEdit(true);
+};
+document.getElementById('mailcode').onclick = function () { this.select(); };
+`;
+
+  return '<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n'
+   + '<title>서울아산병원 ' + month + '월 홍보 실적</title>\n'
+   + '<style id="card-css">' + CSS + '</style>\n'
+   + '<style>\nbody{margin:0;padding:22px 16px 50px;background:#F4F6F5;font-family:"Malgun Gothic","맑은 고딕",sans-serif}\n'
+   + '.wrap{width:640px;margin:0 auto}\n'
+   + '.bar{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}\n'
+   + '.bar button{border:1px solid #CFD8D3;background:#fff;color:#234;font-size:13px;font-weight:700;border-radius:8px;padding:8px 14px;cursor:pointer;font-family:inherit}\n'
+   + '.bar button:hover{background:#EDF3EF}\n.bar button.on{background:#14543F;color:#fff;border-color:#14543F}\n'
+   + '.bar .msg{font-size:12px;color:#6B7C74;margin-left:auto}\n'
+   + '.sheet{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);border-radius:4px}\n'
+   + '#mailwrap{margin-top:18px}\n'
+   + '.mailhow{font-size:12.5px;line-height:1.6;color:#4A5C54;margin-bottom:8px}\n'
+   + '#mailcode{width:100%;height:190px;box-sizing:border-box;font-family:Consolas,monospace;font-size:11px;'
+   + 'line-height:1.5;color:#2B3A33;background:#fff;border:1px solid #CFD8D3;border-radius:8px;padding:10px;resize:vertical}\n'
+   + '@media print{body{background:#fff;padding:0}.bar{display:none}.sheet{box-shadow:none}#mailwrap{display:none}}\n'
+   + '</style>\n</head>\n<body>\n<div class="wrap">\n'
+   + '  <div class="bar">\n'
+   + '    <button id="btn-edit">\u270f\ufe0f 편집</button>\n'
+   + '    <button id="btn-html">\ud83d\udcbe HTML로 저장</button>\n'
+   + '    <button id="btn-png">\ud83d\uddbc\ufe0f 이미지(PNG)로 저장</button>\n'
+   + '    <button id="btn-mail">\ud83d\udce7 메일 본문용 코드</button>\n'
+   + '    <span class="msg" id="msg">편집을 켜고 글자를 눌러 고치세요.</span>\n'
+   + '  </div>\n  <div class="sheet">\n  <div class="card" id="card">\n'
+   + '    <div class="brandbar"></div>\n'
+   + '    <div class="brand" data-edit>서울아산병원</div>\n'
+   + '    <div class="titlewrap">\n'
+   + '      <div class="title" data-edit>' + month + '월 홍보 실적</div>\n'
+   + '      <div class="title-rule"></div>\n'
+   + '    </div>\n    '
+   + box('주요 보도자료', o.press) + '\n    '
+   + box('주요 기사',     o.issues) + '\n    '
+   + box('주요 방송',     o.casts) + '\n'
+   + '    <div class="stats-label">월간 실적</div>\n'
+   + '    <div class="stats">' + o.stats.map(stat).join('') + '</div>\n'
+   + '    <div class="foot" data-edit>서울아산병원 커뮤니케이션실</div>\n'
+   + '  </div>\n  </div>\n'
+   + '  <div id="mailwrap" hidden>\n'
+   + '    <div class="mailhow">메일 쓰기 창의 <b>HTML 소스</b> 편집에 아래를 통째로 붙여넣으세요. '
+   + '글상자를 누르면 전체가 선택됩니다 (Ctrl+C).<br>'
+   + '메일 편집기는 <b>&lt;style&gt;을 지우므로</b> 이 코드는 꾸밈을 칸마다 직접 박아 둔 것이라, 붙여넣어도 모양이 살아 있습니다. '
+   + '장식 곡선만 빠지고 나머지는 그대로입니다.</div>\n'
+   + '    <textarea id="mailcode" readonly spellcheck="false"></textarea>\n'
+   + '  </div>\n</div>\n<script>' + SCRIPT + '<' + '/script>\n</body>\n</html>';
+}
 
 init();
 </script>

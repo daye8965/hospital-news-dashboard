@@ -29,7 +29,7 @@ jobs:
           REPORTER_SHEET_ID:           ${{ secrets.REPORTER_SHEET_ID }}
           REPORTER_SHEET_RANGE:        ${{ secrets.REPORTER_SHEET_RANGE }}
           REPORTER_SHEET_CSV_URL:      ${{ secrets.REPORTER_SHEET_CSV_URL }}
-          SKIP_PRESS_RELEASES: "1"   # 운영본엔 보도자료 게재율 탭이 없다
+          PRESS_PUBLIC: "1"          # 공개 저장소다 — 보도자료 목록에서 담당자 이름을 뺀다
         run: python enrich_articles.py
 
       - name: 변경사항 커밋 & 푸시

@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-25 08:02",
+  "실행시각": "2026-12-25 12:03",
   "전체기사": 36617,
   "지면": {
     "대상": 129,
@@ -15,33 +15,32 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 19,
-    "요청": 12,
-    "영상": 5,
-    "아님": 1,
-    "판정보류": 13,
-    "오류": 0,
+    "대상": 16,
+    "요청": 9,
+    "영상": 3,
+    "아님": 0,
+    "판정보류": 12,
+    "오류": 1,
     "남은대상": 13
   },
   "기자명": {
-    "대상": 1001,
-    "요청": 485,
-    "채움": 8,
-    "이름없음": 7,
-    "오류": 75,
-    "차단호스트": 11,
-    "네이버바이라인없음": 384,
+    "대상": 991,
+    "요청": 61,
+    "채움": 10,
+    "이름없음": 2,
+    "오류": 22,
+    "차단호스트": 10,
+    "네이버바이라인없음": 16,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/421/0009364692",
-      "길이": 252321,
-      "title": "김혜경 여사 \"가끔은 투정 부려도 괜찮아\"…성탄 전야 어린이환우 격려",
+      "url": "https://n.news.naver.com/mnews/article/056/0012320023",
+      "길이": 289124,
+      "title": "조석래 효성 명예회장에 ‘치사량 약물 투여’?…서울대병원 압색",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
-    "시간초과": true,
-    "남은대상": 986
+    "남은대상": 979
   },
   "출입기자": {
     "결과": "대조 완료",

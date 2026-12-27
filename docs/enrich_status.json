@@ -1,13 +1,12 @@
 {
-  "실행시각": "2026-12-28 04:53",
+  "실행시각": "2026-12-28 07:25",
   "전체기사": 36922,
   "지면": {
-    "대상": 107,
-    "요청": 129,
-    "게재확인": 6,
+    "대상": 101,
+    "요청": 124,
+    "게재확인": 0,
     "미게재": 101,
-    "오류": 0,
-    "날짜어긋남": 6
+    "오류": 0
   },
   "직접지정지면": {
     "목록": 1,
@@ -15,26 +14,26 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 24,
-    "요청": 14,
-    "영상": 5,
-    "아님": 6,
+    "대상": 13,
+    "요청": 7,
+    "영상": 0,
+    "아님": 0,
     "판정보류": 13,
     "오류": 0,
     "남은대상": 13
   },
   "기자명": {
-    "대상": 1087,
-    "요청": 536,
-    "채움": 90,
-    "이름없음": 8,
-    "오류": 67,
+    "대상": 991,
+    "요청": 399,
+    "채움": 2,
+    "이름없음": 0,
+    "오류": 84,
     "차단호스트": 8,
-    "네이버바이라인없음": 363,
+    "네이버바이라인없음": 305,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/422/0000940249",
-      "길이": 289985,
-      "title": "효성 조석래 회장 '살해 의혹' 추가 입건…사직 의사 2명도 내사",
+      "url": "https://n.news.naver.com/mnews/article/421/0009366678",
+      "길이": 267211,
+      "title": "'조석래 사망 의혹' 사직 의사 2명도 내사…29일 영장심의위(종합)",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",

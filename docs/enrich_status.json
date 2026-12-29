@@ -1,12 +1,13 @@
 {
-  "실행시각": "2026-12-29 13:38",
-  "전체기사": 37134,
+  "실행시각": "2026-12-30 05:58",
+  "전체기사": 37505,
   "지면": {
-    "대상": 67,
-    "요청": 118,
-    "게재확인": 0,
-    "미게재": 67,
-    "오류": 0
+    "대상": 103,
+    "요청": 126,
+    "게재확인": 10,
+    "미게재": 93,
+    "오류": 0,
+    "날짜어긋남": 7
   },
   "직접지정지면": {
     "목록": 1,
@@ -14,41 +15,42 @@
     "이번에바뀐행": 0
   },
   "영상": {
-    "대상": 14,
-    "요청": 8,
-    "영상": 0,
-    "아님": 0,
-    "판정보류": 14,
+    "대상": 33,
+    "요청": 20,
+    "영상": 9,
+    "아님": 9,
+    "판정보류": 15,
     "오류": 0,
-    "남은대상": 14
+    "남은대상": 15
   },
   "기자명": {
-    "대상": 993,
-    "요청": 83,
-    "채움": 1,
-    "이름없음": 0,
-    "오류": 28,
-    "차단호스트": 10,
-    "네이버바이라인없음": 44,
+    "대상": 1364,
+    "요청": 545,
+    "채움": 328,
+    "이름없음": 27,
+    "오류": 51,
+    "차단호스트": 8,
+    "네이버바이라인없음": 131,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/421/0009367834",
-      "길이": 257426,
-      "title": "통증 완화 진료도 위축될라…서울대 의료진 수사에 의료계 난감",
+      "url": "https://n.news.naver.com/mnews/article/056/0012322596",
+      "길이": 294209,
+      "title": "‘과실치사→살인 혐의’…‘조석래 사망 의혹’ 수사 향방은?",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
-    "남은대상": 992
+    "시간초과": true,
+    "남은대상": 1009
   },
   "출입기자": {
     "결과": "대조 완료",
     "명단인원": 542,
-    "표시기사": 7572
+    "표시기사": 7662
   },
   "보도자료": {
-    "목록": 639,
-    "배포일없음": 14,
+    "목록": 640,
+    "배포일없음": 13,
     "특정매체전용": 3,
     "담당열": "뺌 (PRESS_PUBLIC)",
     "기간": "2021-01-05 ~ 2027-01-18"

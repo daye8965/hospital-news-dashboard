@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-29 10:59",
+  "실행시각": "2026-12-29 13:38",
   "전체기사": 37134,
   "지면": {
     "대상": 67,
@@ -15,7 +15,7 @@
   },
   "영상": {
     "대상": 14,
-    "요청": 3,
+    "요청": 8,
     "영상": 0,
     "아님": 0,
     "판정보류": 14,
@@ -23,17 +23,17 @@
     "남은대상": 14
   },
   "기자명": {
-    "대상": 994,
-    "요청": 35,
+    "대상": 993,
+    "요청": 83,
     "채움": 1,
-    "이름없음": 1,
-    "오류": 17,
+    "이름없음": 0,
+    "오류": 28,
     "차단호스트": 10,
-    "네이버바이라인없음": 6,
+    "네이버바이라인없음": 44,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/056/0012321632",
-      "길이": 293736,
-      "title": "[단독] 조석래 공식 사인은 ‘바터팽대부암?’…조현문 “황망·참담”",
+      "url": "https://n.news.naver.com/mnews/article/421/0009367834",
+      "길이": 257426,
+      "title": "통증 완화 진료도 위축될라…서울대 의료진 수사에 의료계 난감",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",

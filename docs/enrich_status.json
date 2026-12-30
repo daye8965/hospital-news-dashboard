@@ -1,5 +1,5 @@
 {
-  "실행시각": "2026-12-30 08:45",
+  "실행시각": "2026-12-30 12:30",
   "전체기사": 37507,
   "지면": {
     "대상": 94,
@@ -16,31 +16,31 @@
   "영상": {
     "대상": 14,
     "요청": 8,
-    "영상": 1,
+    "영상": 0,
     "아님": 0,
-    "판정보류": 12,
-    "오류": 1,
-    "남은대상": 13
+    "판정보류": 14,
+    "오류": 0,
+    "남은대상": 14
   },
   "기자명": {
     "대상": 1008,
-    "요청": 436,
-    "채움": 4,
+    "요청": 294,
+    "채움": 18,
     "이름없음": 0,
-    "오류": 78,
+    "오류": 83,
     "차단호스트": 8,
-    "네이버바이라인없음": 346,
+    "네이버바이라인없음": 185,
     "네이버진단": {
-      "url": "https://n.news.naver.com/mnews/article/421/0009371248",
-      "길이": 268650,
-      "title": "'효성 조석래 사망 의혹' 영장심의위, 영장 청구 '부적정' 판단(종합)",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277910",
+      "길이": 286587,
+      "title": "윤영남 연세대 의대 교수, 대한심장혈관흉부외과학회 신임 이사장 선출",
       "byline_s태그": false,
       "journalist태그": true,
       "journalist주변HTML": "2> </div> <div class=\"media_end_head_info nv_notrans \"> <div class=\"media_end_head_info_journalist\"> <div class=\"media_end_head_journalist_info\"> <div class=\"media_end_head_info_datestamp\"> <div class=\"media_end_head_info_datestamp_bunch_area\"> <div class=\"media_end_head_info_datestamp_group\"> <div class=\"media_end_head_info_datestamp_bunch\"> <em class=\"media_end_head_info_datestamp_term\">입력</em> <span class=\"media_end_head_info_datestamp_time _ARTICLE_DATE_TIME\" data-da",
       "jsonld_author": false
     },
     "시간초과": true,
-    "남은대상": 1004
+    "남은대상": 990
   },
   "출입기자": {
     "결과": "대조 완료",
@@ -48,8 +48,8 @@
     "표시기사": 7664
   },
   "보도자료": {
-    "목록": 640,
-    "배포일없음": 13,
+    "목록": 641,
+    "배포일없음": 12,
     "특정매체전용": 3,
     "담당열": "뺌 (PRESS_PUBLIC)",
     "기간": "2021-01-05 ~ 2027-01-18"
